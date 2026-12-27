@@ -1,0 +1,35 @@
+# Desert Digital
+
+> Desert Digital is a small business in Phoenix, Arizona. It trains teams to use AI, advises small businesses, helps new ones get started, gives phone and computer help remotely, and repairs devices.
+
+Desert Digital is run by two people. The website is a preview. Prices are given on request.
+
+A good fit for:
+
+- A small team that wants to learn AI on its own work
+- An owner who is stuck on a decision about a tool, a price or a next step
+- A new business that needs a logo, colors and templates
+- Someone who wants a patient person to help with a phone or computer
+- Someone with a cracked, dead or damaged device who wants a price before any work starts
+
+The request form on the website isn't connected yet.
+
+## Services
+
+- [Team AI training](https://camptonsworld.github.io/desert-digital/#s-training): A two-hour live session for up to 10 people, using three of the team's own tasks
+- [Advice hour](https://camptonsworld.github.io/desert-digital/#s-advice): One hour by phone or video on one decision, with written notes
+- [Monthly scaling plan](https://camptonsworld.github.io/desert-digital/#s-scaling): Two calls and one finished improvement a month, plus email answers within one business day
+- [Business Kickstart](https://camptonsworld.github.io/desert-digital/#s-brand): Logo, colors and fonts, a short style guide, business card design and social media templates
+- [HelloFix phone help](https://camptonsworld.github.io/desert-digital/#s-phone): Up to 30 minutes of remote help with one phone problem
+- [Remote computer help](https://camptonsworld.github.io/desert-digital/#s-pc): Help by phone or shared screen
+- [Repairs](https://camptonsworld.github.io/desert-digital/#s-repair): Phones, computers and other devices
+
+## HelloFix
+
+- [Free phone guide](https://camptonsworld.github.io/desert-digital/#hello-fix): Step-by-step help for a battery that dies fast, full storage, a slow phone, no signal, a cracked or wet phone, and scams. It needs no account
+
+Desert Digital never asks for a password, a PIN or a code sent to a phone.
+
+## Optional
+
+- [Free first look](https://camptonsworld.github.io/desert-digital/#ask): A 30-minute call and one page of feedback

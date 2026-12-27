@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://camptonsworld.github.io/desert-digital/sitemap.xml
